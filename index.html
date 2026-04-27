@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dataverse Dashboard | Simulation</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="dashboard">
+        <aside class="sidebar">
+            <h2>Dataverse 2026</h2>
+            <nav>
+                <a href="#" class="active">Accueil</a>
+                <a href="#">Hackathon</a>
+                <a href="#">Intervenants</a>
+            </nav>
+        </aside>
+        
+        <main class="content">
+            <header>
+                <h1>Tableau de Bord Participant</h1>
+                <button id="theme-toggle">Changer Style</button>
+            </header>
+            
+            <section class="stats">
+                <div class="card">
+                    <h3>Inscriptions</h3>
+                    <p class="value">128</p>
+                </div>
+                <div class="card">
+                    <h3>Temps restant</h3>
+                    <p class="value" id="countdown">00:00:00</p>
+                </div>
+            </section>
+
+            <div class="chat-sim">
+                <h3>Chatbot Simulation (Front-only)</h3>
+                <div id="chat-box"></div>
+                <input type="text" id="chat-input" placeholder="Posez une question...">
+            </div>
+        </main>
+    </div>
+    <script src="main.js"></script>
+</body>
+</html>
